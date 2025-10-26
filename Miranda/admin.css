@@ -1,0 +1,151 @@
+/* ADMIN DASHBOARD STYLES */
+
+.admin-section {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 60% 20%, #dd2476 0%, #ff512f 100%);
+  animation: gradientMove 10s infinite alternate;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 100%; }
+  100% { background-position: 100% 0%; }
+}
+
+.admin-card {
+  background: #fff;
+  padding: 2.7em 2.2em;
+  border-radius: 22px;
+  box-shadow: 0 8px 36px rgba(221,36,118,0.10), 0 2px 8px rgba(106,5,114,0.09);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  animation: fadeInUp 1.1s ease;
+  position: relative;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.admin-card h2 {
+  color: #dd2476;
+  margin-bottom: 1.2em;
+  font-size: 1.7em;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.admin-card p {
+  color: #333;
+  margin-bottom: 1.2em;
+  font-size: 1.03em;
+}
+
+.admin-card strong {
+  color: #ff512f;
+}
+
+/* Admin Menu */
+.admin-menu {
+  list-style: none;
+  padding: 0;
+  margin: 2em 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.admin-menu li {
+  margin: 0;
+}
+
+.admin-menu a {
+  display: inline-block;
+  font-weight: bold;
+  font-size: 1em;
+  padding: 0.75em 2.2em;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff512f 0%, #dd2476 100%);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(221,36,118,0.11);
+  transition: background 0.3s, transform 0.15s, box-shadow 0.18s;
+  position: relative;
+  overflow: hidden;
+}
+
+.admin-menu a::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255,255,255,0.17);
+  border-radius: 100px;
+  transform: translate(-50%, -50%);
+  transition: width 0.4s, height 0.4s;
+  z-index: 0;
+}
+
+.admin-menu a:hover {
+  background: linear-gradient(90deg, #dd2476 0%, #ff512f 100%);
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 8px 24px rgba(221,36,118,0.18), 0 2px 8px rgba(106,5,114,0.13);
+}
+
+.admin-menu a:hover::before {
+  width: 170%;
+  height: 400%;
+}
+
+/* Admin Action Button */
+.admin-btn {
+  margin-top: 1em;
+  display: inline-block;
+  font-weight: bold;
+  padding: 0.8em 2.2em;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #6a0572 0%, #ff512f 100%);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(106,5,114,0.10);
+  transition: background 0.3s, transform 0.18s;
+}
+
+.admin-btn:hover {
+  background: linear-gradient(90deg, #ff512f 0%, #dd2476 100%);
+  transform: scale(1.08);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .admin-card {
+    padding: 1.3em 0.7em;
+    border-radius: 13px;
+    max-width: 98vw;
+  }
+  .admin-menu a,
+  .admin-btn {
+    padding-left: 0.7em;
+    padding-right: 0.7em;
+    font-size: 1em;
+  }
+}
+footer {
+  background: linear-gradient(90deg, #dd2476 60%, #ff512f 100%);
+  color: #fff1fa;
+  text-align: center;
+  padding: 17px 0 10px 0;
+  font-size: 1em;
+  letter-spacing: 1px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  box-shadow: 0 -2px 12px #dd247650;
+}
